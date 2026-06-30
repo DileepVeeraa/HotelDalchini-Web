@@ -1,0 +1,14 @@
+{
+  "skillOverrides": {
+    "gsap-utils": "off",
+    "gsap-core": "off",
+    "gsap-frameworks": "off",
+    "gsap-performance": "off",
+    "gsap-plugins": "off",
+    "gsap-react": "off",
+    "gsap-scrolltrigger": "off",
+    "gsap-timeline": "off",
+    "mobile-app-testing": "off",
+    "ui-styling": "off"
+  }
+}

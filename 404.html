@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, follow">
+  <title>Page Not Found — Hotel Dalchini</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <style>
+    .error-page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 24px;
+      background: var(--bg);
+    }
+    .error-code {
+      font-family: var(--font-display);
+      font-size: clamp(80px, 18vw, 160px);
+      font-weight: 900;
+      color: var(--accent);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+    .error-title {
+      font-family: var(--font-display);
+      font-size: clamp(24px, 4vw, 40px);
+      font-weight: 700;
+      color: var(--black);
+      margin-bottom: 16px;
+    }
+    .error-desc {
+      font-size: clamp(14px, 1.5vw, 17px);
+      color: var(--gray);
+      max-width: 480px;
+      line-height: 1.75;
+      margin-bottom: 36px;
+    }
+    .error-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      justify-content: center;
+    }
+    .error-link {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      padding: 14px 28px;
+      border: 2px solid var(--black);
+      color: var(--black);
+      transition: background .2s, color .2s;
+    }
+    .error-link:hover {
+      background: var(--black);
+      color: var(--white);
+    }
+  </style>
+</head>
+<body>
+  <nav class="topnav" id="myTopnav">
+    <div class="nav-top-row">
+      <div class="logo">HOTEL DALCHINI</div>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu">&#9776;</button>
+    </div>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">HOME</a>
+      <a href="menu.html">MENU</a>
+      <a href="about.html">ABOUT</a>
+      <a href="contact.html">CONTACT</a>
+    </div>
+  </nav>
+  <main class="error-page">
+    <div class="error-code">404</div>
+    <h1 class="error-title">Page Not Found</h1>
+    <p class="error-desc">The page you're looking for doesn't exist or has been moved. Let us help you find your way back to great food.</p>
+    <div class="error-links">
+      <a href="index.html" class="error-link">HOME</a>
+      <a href="menu.html" class="error-link">MENU</a>
+      <a href="about.html" class="error-link">ABOUT</a>
+      <a href="contact.html" class="error-link">CONTACT</a>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="footer-logo">
+      <img src="images/hoteldalchini.svg" alt="Hotel Dalchini" width="100" height="100">
+    </div>
+    <div class="footer-box">
+      <div class="footer-box1">
+        <b>HOTEL DALCHINI</b>
+        <p>RESTAURANT | DINE-IN | TAKE AWAY</p>
+        <div class="footer-box2">
+          A: Dilsukhnagar, Hyderabad<br>
+          Telangana, India<br><br>
+          Mon–Sun: 12:00 PM – 10:30 PM
+        </div>
+      </div>
+      <div class="footer-box3">
+        <p class="link-head"><u>PAGES</u></p>
+        <a href="index.html">HOME</a>
+        <a href="menu.html">MENU</a>
+        <a href="about.html">ABOUT</a>
+        <a href="contact.html">CONTACT</a>
+        <a href="privacy.html">PRIVACY</a>
+      </div>
+
+      <div class="footer-box3">
+        <p class="link-head"><u>SOCIAL</u></p>
+        <a href="https://www.zomato.com/hyderabad/hotel-dalchini-dilsukhnagar" target="_blank" rel="noopener noreferrer">ZOMATO</a>
+        <a href="https://www.swiggy.com/city/hyderabad/hotel-dalchini-kothapet-and-dilsukhnagar-rest1272123" target="_blank" rel="noopener noreferrer">SWIGGY</a>
+        <a href="https://www.instagram.com/hotel_dalchini_dilsukhnagar/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
+        <a href="https://maps.app.goo.gl/BTUAG56hA1qtLFz76" target="_blank" rel="noopener noreferrer">GOOGLE MAPS</a>
+      </div>
+    </div>
+    <p>&copy; 2026 by Hotel Dalchini. All rights reserved. <a href="https://maps.app.goo.gl/BTUAG56hA1qtLFz76" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

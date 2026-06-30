@@ -1,0 +1,26 @@
+{
+  "name": "Hotel Dalchini — Indian Restaurant & Cafe",
+  "short_name": "Hotel Dalchini",
+  "description": "Authentic Indian Restaurant & Cafe in Dilsukhnagar, Hyderabad. Biryanis, curries, and more.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eeecec",
+  "theme_color": "#c0392b",
+  "icons": [
+    {
+      "src": "/images/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "/images/hero.webp",
+      "sizes": "192x192",
+      "type": "image/webp"
+    },
+    {
+      "src": "/images/hero.webp",
+      "sizes": "512x512",
+      "type": "image/webp"
+    }
+  ]
+}

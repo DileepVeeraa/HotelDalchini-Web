@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hotel Dalchini Menu — Authentic Indian starters, mains, biryanis, desserts and more. Dilsukhnagar, Hyderabad.">
+  <title>Menu — Hotel Dalchini</title>
+  <link rel="canonical" href="https://www.hoteldalchini.com/menu.html">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <link rel="manifest" href="site.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Menu — Hotel Dalchini | Biryanis, Curries & More">
+  <meta property="og:description" content="Explore the menu at Hotel Dalchini in Dilsukhnagar, Hyderabad. Authentic biryanis, slow-cooked curries, starters, and desserts. Dine-in or order online.">
+  <meta property="og:image" content="images/ogimage.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://www.hoteldalchini.com/menu.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Menu — Hotel Dalchini | Biryanis, Curries & More">
+  <meta name="twitter:description" content="Explore the menu at Hotel Dalchini in Dilsukhnagar, Hyderabad. Authentic biryanis, slow-cooked curries, starters, and desserts.">
+  <meta name="twitter:image" content="images/ogimage.webp">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Hotel Dalchini",
+    "image": "https://www.hoteldalchini.com/images/hero.webp",
+    "url": "https://www.hoteldalchini.com",
+    "telephone": "+918179947465",
+    "servesCuisine": ["Indian", "Hyderabadi", "Chinese"],
+    "priceRange": "\u20B920-\u20B91199",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Dilsukhnagar",
+      "addressLocality": "Hyderabad",
+      "addressRegion": "Telangana",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 17.3646,
+      "longitude": 78.5257
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "12:00",
+        "closes": "22:30"
+      }
+    ],
+    "sameAs": [
+      "https://www.instagram.com/hotel_dalchini_dilsukhnagar/",
+      "https://www.zomato.com/hyderabad/hotel-dalchini-dilsukhnagar",
+      "https://www.swiggy.com/city/hyderabad/hotel-dalchini-kothapet-and-dilsukhnagar-rest1272123"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.hoteldalchini.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Menu", "item": "https://www.hoteldalchini.com/menu.html" }
+    ]
+  }
+  </script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  <style>
+    /* ── Tab Bar ── */
+    .menu-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 28px 40px 0;
+      border-bottom: 1px solid #e0e0e0;
+      background: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .menu-tab-btn {
+      background: none;
+      border: none;
+      border-bottom: 3px solid transparent;
+      padding: 10px 16px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #888;
+      cursor: pointer;
+      transition: color 0.2s, border-color 0.2s;
+      margin-bottom: -1px;
+    }
+    .menu-tab-btn:hover {
+      color: #222;
+    }
+    .menu-tab-btn.active {
+      color: #111;
+      border-bottom-color: #111;
+    }
+
+    /* ── Tab Panels ── */
+    .menu-tab-panel {
+      display: none;
+      padding: 40px;
+    }
+    .menu-tab-panel.active {
+      display: block;
+      animation: fadeInUp 0.4s ease-out;
+    }
+
+    /* ── Section heading inside a panel ── */
+    .menu-section-heading {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #aaa;
+      margin: 32px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #f0f0f0;
+    }
+    .menu-section-heading:first-child {
+      margin-top: 0;
+    }
+
+    /* ── Reuse existing grid + row classes ── */
+    .menu-tab-panel .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 0 48px;
+    }
+    .menu-tab-panel .menu-category {
+      margin-bottom: 8px;
+    }
+    .menu-tab-panel .menu-category h3 {
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #444;
+      margin: 20px 0 8px;
+    }
+    .menu-tab-panel .menu-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 5px 0;
+      border-bottom: 1px dotted #ebebeb;
+      gap: 8px;
+    }
+    .menu-tab-panel .dish-name {
+      font-size: 0.9rem;
+      color: #222;
+    }
+    .menu-tab-panel .dish-price {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: #111;
+      white-space: nowrap;
+    }
+
+    /* ── Disclaimer note for (?) items ── */
+    .menu-note {
+      font-size: 0.72rem;
+      color: #aaa;
+      margin-top: 24px;
+      padding-top: 12px;
+      border-top: 1px solid #f0f0f0;
+    }
+
+    @media (max-width: 600px) {
+      .menu-tabs {
+        padding: 16px 16px 0;
+        gap: 2px;
+      }
+      .menu-tab-btn {
+        font-size: 0.7rem;
+        padding: 8px 10px;
+      }
+      .menu-tab-panel {
+        padding: 24px 16px;
+      }
+      .menu-tab-panel .menu-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="topnav" id="myTopnav">
+    <div class="nav-top-row">
+      <div class="logo">HOTEL DALCHINI</div>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu">&#9776;</button>
+    </div>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">HOME</a>
+      <a href="menu.html" class="active">MENU</a>
+      <a href="about.html">ABOUT</a>
+      <a href="contact.html">CONTACT</a>
+    </div>
+  </nav>
+
+  <div class="menu-hero" id="heroSection">
+    <video src="videos/menu.mp4" autoplay loop muted playsinline></video>
+    <h1 class="menu-hero-title">MENU</h1>
+  </div>
+
+  <section class="menu-panel reveal">
+    <div class="menu-images-row">
+      <div class="img-box"><img src="images/gallery-13.webp" alt="Dish"></div>
+      <div class="img-box"><img src="images/gallery-10.webp" alt="Dish"></div>
+      <div class="img-box"><img src="images/gallery-4.webp" alt="Dish"></div>
+    </div>
+
+    <!-- Tab Bar -->
+    <nav class="menu-tabs" id="menuTabs" aria-label="Menu categories">
+      <button class="menu-tab-btn active" data-tab="rice">Rice &amp; Bread</button>
+      <button class="menu-tab-btn" data-tab="chinese">Chinese</button>
+      <button class="menu-tab-btn" data-tab="starters">Starters</button>
+      <button class="menu-tab-btn" data-tab="biryani">Biryani</button>
+      <button class="menu-tab-btn" data-tab="pulao">Pulao</button>
+      <button class="menu-tab-btn" data-tab="curries">Curries</button>
+      <button class="menu-tab-btn" data-tab="meals">Meals &amp; Combos</button>
+      <button class="menu-tab-btn" data-tab="extras">Extras &amp; More</button>
+    </nav>
+
+    <!-- ══════════════════════════════════════
+         TAB 1 — RICE & LIGHT
+    ══════════════════════════════════════ -->
+    <div class="menu-tab-panel active" id="tab-rice">
+      <div class="menu-grid">
+
+        <div class="menu-category">
+          <h3>99 Menu</h3>
+          <div class="menu-row"><span class="dish-name">Lemon Rice</span><span class="dish-price">&#8377;79</span></div>
+          <div class="menu-row"><span class="dish-name">Curd Rice</span><span class="dish-price">&#8377;89</span></div>
+          <div class="menu-row"><span class="dish-name">Tomato Rice</span><span class="dish-price">&#8377;89</span></div>
+          <div class="menu-row"><span class="dish-name">Pudina Rice</span><span class="dish-price">&#8377;99</span></div>
+          <div class="menu-row"><span class="dish-name">Jeera Rice</span><span class="dish-price">&#8377;99</span></div>
+          <div class="menu-row"><span class="dish-name">Sambar Rice</span><span class="dish-price">&#8377;99</span></div>
+          <div class="menu-row"><span class="dish-name">Combo Flavoured Rice (Any 4)</span><span class="dish-price">&#8377;119</span></div>
+          <div class="menu-row"><span class="dish-name">Bagara Rice</span><span class="dish-price">&#8377;99</span></div>
+          <div class="menu-row"><span class="dish-name">Dal Fry</span><span class="dish-price">&#8377;99</span></div>
+          <div class="menu-row"><span class="dish-name">Dal Tadka</span><span class="dish-price">&#8377;99</span></div>
+          <div class="menu-row"><span class="dish-name">Omelette</span><span class="dish-price">&#8377;69</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Rice</h3>
+          <div class="menu-row"><span class="dish-name">Steamed Rice</span><span class="dish-price">&#8377;70</span></div>
+          <div class="menu-row"><span class="dish-name">Bagara Rice</span><span class="dish-price">&#8377;99</span></div>
+          <div class="menu-row"><span class="dish-name">Jeera Rice</span><span class="dish-price">&#8377;129</span></div>
+          <div class="menu-row"><span class="dish-name">Ghee Rice</span><span class="dish-price">&#8377;149</span></div>
+          <div class="menu-row"><span class="dish-name">Curd Rice</span><span class="dish-price">&#8377;89</span></div>
+          <div class="menu-row"><span class="dish-name">Lemon Rice</span><span class="dish-price">&#8377;79</span></div>
+          <div class="menu-row"><span class="dish-name">Tomato Rice</span><span class="dish-price">&#8377;89</span></div>
+          <div class="menu-row"><span class="dish-name">Pudina Rice</span><span class="dish-price">&#8377;99</span></div>
+          <div class="menu-row"><span class="dish-name">Sambar Rice</span><span class="dish-price">&#8377;99</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Sangati</h3>
+          <div class="menu-row"><span class="dish-name">Ragi Sangati</span><span class="dish-price">&#8377;79</span></div>
+          <div class="menu-row"><span class="dish-name">Ragi Sangati with Chicken Curry</span><span class="dish-price">&#8377;279</span></div>
+          <div class="menu-row"><span class="dish-name">Ragi Sangati with Natukodi Curry</span><span class="dish-price">&#8377;349</span></div>
+          <div class="menu-row"><span class="dish-name">Ragi Sangati with Mutton Curry</span><span class="dish-price">&#8377;379</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Roti &amp; Breads</h3>
+          <div class="menu-row"><span class="dish-name">Plain Roti</span><span class="dish-price">&#8377;20</span></div>
+          <div class="menu-row"><span class="dish-name">Butter Roti</span><span class="dish-price">&#8377;25</span></div>
+          <div class="menu-row"><span class="dish-name">Tandoori Roti</span><span class="dish-price">&#8377;25</span></div>
+          <div class="menu-row"><span class="dish-name">Butter Tandoori Roti</span><span class="dish-price">&#8377;30</span></div>
+          <div class="menu-row"><span class="dish-name">Plain Naan</span><span class="dish-price">&#8377;35</span></div>
+          <div class="menu-row"><span class="dish-name">Butter Naan</span><span class="dish-price">&#8377;45</span></div>
+          <div class="menu-row"><span class="dish-name">Garlic Naan</span><span class="dish-price">&#8377;55</span></div>
+          <div class="menu-row"><span class="dish-name">Butter Garlic Naan</span><span class="dish-price">&#8377;60</span></div>
+          <div class="menu-row"><span class="dish-name">Kulcha</span><span class="dish-price">&#8377;50</span></div>
+          <div class="menu-row"><span class="dish-name">Butter Kulcha</span><span class="dish-price">&#8377;60</span></div>
+          <div class="menu-row"><span class="dish-name">Laccha Paratha</span><span class="dish-price">&#8377;60</span></div>
+          <div class="menu-row"><span class="dish-name">Butter Laccha Paratha</span><span class="dish-price">&#8377;70</span></div>
+          <div class="menu-row"><span class="dish-name">Rumali Roti</span><span class="dish-price">&#8377;35</span></div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════
+         TAB 2 — CHINESE
+    ══════════════════════════════════════ -->
+    <div class="menu-tab-panel" id="tab-chinese">
+      <div class="menu-grid">
+
+        <div class="menu-category">
+          <h3>Veg Chinese</h3>
+          <div class="menu-row"><span class="dish-name">Veg Manchuria Dry</span><span class="dish-price">&#8377;99</span></div>
+          <div class="menu-row"><span class="dish-name">Veg Manchuria Wet</span><span class="dish-price">&#8377;99</span></div>
+          <div class="menu-row"><span class="dish-name">Veg Noodles</span><span class="dish-price">&#8377;79</span></div>
+          <div class="menu-row"><span class="dish-name">Veg Fried Rice Bowl</span><span class="dish-price">&#8377;79</span></div>
+          <div class="menu-row"><span class="dish-name">Veg Schezwan Fried Rice</span><span class="dish-price">&#8377;99</span></div>
+          <div class="menu-row"><span class="dish-name">Veg Triple Fried Rice</span><span class="dish-price">&#8377;129</span></div>
+          <div class="menu-row"><span class="dish-name">Paneer Fried Rice</span><span class="dish-price">&#8377;139</span></div>
+          <div class="menu-row"><span class="dish-name">Mushroom Fried Rice</span><span class="dish-price">&#8377;139</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Egg Chinese</h3>
+          <div class="menu-row"><span class="dish-name">Egg Fried Rice</span><span class="dish-price">&#8377;99</span></div>
+          <div class="menu-row"><span class="dish-name">Egg Noodles</span><span class="dish-price">&#8377;99</span></div>
+          <div class="menu-row"><span class="dish-name">Egg Schezwan Fried Rice</span><span class="dish-price">&#8377;119</span></div>
+          <div class="menu-row"><span class="dish-name">Egg Triple Fried Rice</span><span class="dish-price">&#8377;149</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Chicken Chinese</h3>
+          <div class="menu-row"><span class="dish-name">Chicken Fried Rice</span><span class="dish-price">&#8377;129</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Noodles</span><span class="dish-price">&#8377;129</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Schezwan Fried Rice</span><span class="dish-price">&#8377;149</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Triple Fried Rice</span><span class="dish-price">&#8377;179</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken 65 Fried Rice</span><span class="dish-price">&#8377;159</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Manchuria Fried Rice</span><span class="dish-price">&#8377;159</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Mixed Chinese</h3>
+          <div class="menu-row"><span class="dish-name">Mixed Fried Rice</span><span class="dish-price">&#8377;179</span></div>
+          <div class="menu-row"><span class="dish-name">Mixed Noodles</span><span class="dish-price">&#8377;179</span></div>
+          <div class="menu-row"><span class="dish-name">Mixed Triple Fried Rice</span><span class="dish-price">&#8377;219</span></div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════
+         TAB 3 — STARTERS
+    ══════════════════════════════════════ -->
+    <div class="menu-tab-panel" id="tab-starters">
+      <div class="menu-grid">
+
+        <div class="menu-category">
+          <h3>Veg Starters</h3>
+          <div class="menu-row"><span class="dish-name">Veg Manchuria Dry</span><span class="dish-price">&#8377;199</span></div>
+          <div class="menu-row"><span class="dish-name">Veg Manchuria Wet</span><span class="dish-price">&#8377;199</span></div>
+          <div class="menu-row"><span class="dish-name">Veg 65</span><span class="dish-price">&#8377;209</span></div>
+          <div class="menu-row"><span class="dish-name">Chilli Paneer</span><span class="dish-price">&#8377;239</span></div>
+          <div class="menu-row"><span class="dish-name">Paneer Majestic</span><span class="dish-price">&#8377;249</span></div>
+          <div class="menu-row"><span class="dish-name">Paneer Tikka</span><span class="dish-price">&#8377;269</span></div>
+          <div class="menu-row"><span class="dish-name">Paneer 65</span><span class="dish-price">&#8377;249</span></div>
+          <div class="menu-row"><span class="dish-name">Mushroom 65</span><span class="dish-price">&#8377;239</span></div>
+          <div class="menu-row"><span class="dish-name">Mushroom Manchuria</span><span class="dish-price">&#8377;239</span></div>
+          <div class="menu-row"><span class="dish-name">Crispy Corn</span><span class="dish-price">&#8377;229</span></div>
+          <div class="menu-row"><span class="dish-name">Gobi 65</span><span class="dish-price">&#8377;219</span></div>
+          <div class="menu-row"><span class="dish-name">Baby Corn Manchuria</span><span class="dish-price">&#8377;239</span></div>
+          <div class="menu-row"><span class="dish-name">Baby Corn 65</span><span class="dish-price">&#8377;239</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Chicken Starters</h3>
+          <div class="menu-row"><span class="dish-name">Chicken 65</span><span class="dish-price">&#8377;249</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Majestic</span><span class="dish-price">&#8377;269</span></div>
+          <div class="menu-row"><span class="dish-name">Chilli Chicken</span><span class="dish-price">&#8377;259</span></div>
+          <div class="menu-row"><span class="dish-name">Dragon Chicken</span><span class="dish-price">&#8377;269</span></div>
+          <div class="menu-row"><span class="dish-name">Pepper Chicken</span><span class="dish-price">&#8377;279</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Manchuria</span><span class="dish-price">&#8377;259</span></div>
+          <div class="menu-row"><span class="dish-name">Garlic Chicken</span><span class="dish-price">&#8377;269</span></div>
+          <div class="menu-row"><span class="dish-name">Ginger Chicken</span><span class="dish-price">&#8377;269</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Lollipop</span><span class="dish-price">&#8377;279</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Tikka</span><span class="dish-price">&#8377;299</span></div>
+          <div class="menu-row"><span class="dish-name">Tangdi Kebab</span><span class="dish-price">&#8377;319</span></div>
+          <div class="menu-row"><span class="dish-name">Hariyali Chicken</span><span class="dish-price">&#8377;309</span></div>
+          <div class="menu-row"><span class="dish-name">Afghani Chicken</span><span class="dish-price">&#8377;319</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Wings</span><span class="dish-price">&#8377;279</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Roast</span><span class="dish-price">&#8377;299</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Pakoda</span><span class="dish-price">&#8377;259</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Mutton Starters</h3>
+          <div class="menu-row"><span class="dish-name">Mutton Fry</span><span class="dish-price">&#8377;349</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Pepper Fry</span><span class="dish-price">&#8377;359</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Ghee Roast</span><span class="dish-price">&#8377;369</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Chukka</span><span class="dish-price">&#8377;359</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Majestic</span><span class="dish-price">&#8377;359</span></div>
+          <div class="menu-row"><span class="dish-name">Liver Fry</span><span class="dish-price">&#8377;229</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Fish &amp; Prawns Starters</h3>
+          <div class="menu-row"><span class="dish-name">Apollo Fish</span><span class="dish-price">&#8377;299</span></div>
+          <div class="menu-row"><span class="dish-name">Chilli Fish</span><span class="dish-price">&#8377;309</span></div>
+          <div class="menu-row"><span class="dish-name">Fish Manchuria</span><span class="dish-price">&#8377;309</span></div>
+          <div class="menu-row"><span class="dish-name">Fish Fry</span><span class="dish-price">&#8377;289</span></div>
+          <div class="menu-row"><span class="dish-name">Fish 65</span><span class="dish-price">&#8377;299</span></div>
+          <div class="menu-row"><span class="dish-name">Prawns Fry</span><span class="dish-price">&#8377;349</span></div>
+          <div class="menu-row"><span class="dish-name">Prawns 65</span><span class="dish-price">&#8377;349</span></div>
+          <div class="menu-row"><span class="dish-name">Prawns Manchuria</span><span class="dish-price">&#8377;349</span></div>
+          <div class="menu-row"><span class="dish-name">Chilli Prawns</span><span class="dish-price">&#8377;359</span></div>
+          <div class="menu-row"><span class="dish-name">Garlic Prawns</span><span class="dish-price">&#8377;359</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Authentic Vepullu</h3>
+          <div class="menu-row"><span class="dish-name">Chicken Vepudu</span><span class="dish-price">&#8377;219</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Fry</span><span class="dish-price">&#8377;219</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Roast</span><span class="dish-price">&#8377;229</span></div>
+          <div class="menu-row"><span class="dish-name">Natukodi Vepudu</span><span class="dish-price">&#8377;299</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Vepudu</span><span class="dish-price">&#8377;329</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Fry</span><span class="dish-price">&#8377;329</span></div>
+          <div class="menu-row"><span class="dish-name">Liver Fry</span><span class="dish-price">&#8377;199</span></div>
+          <div class="menu-row"><span class="dish-name">Apollo Fish</span><span class="dish-price">&#8377;269</span></div>
+          <div class="menu-row"><span class="dish-name">Fish Fry</span><span class="dish-price">&#8377;249</span></div>
+          <div class="menu-row"><span class="dish-name">Prawns Fry</span><span class="dish-price">&#8377;299</span></div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════
+         TAB 4 — BIRYANI
+    ══════════════════════════════════════ -->
+    <div class="menu-tab-panel" id="tab-biryani">
+      <div class="menu-grid">
+
+        <div class="menu-category">
+          <h3>Veg Biryani</h3>
+          <div class="menu-row"><span class="dish-name">Veg Dum Biryani</span><span class="dish-price">&#8377;149</span></div>
+          <div class="menu-row"><span class="dish-name">Veg Spl Dum Biryani</span><span class="dish-price">&#8377;169</span></div>
+          <div class="menu-row"><span class="dish-name">Paneer Dum Biryani</span><span class="dish-price">&#8377;189</span></div>
+          <div class="menu-row"><span class="dish-name">Mushroom Dum Biryani</span><span class="dish-price">&#8377;189</span></div>
+          <div class="menu-row"><span class="dish-name">Veg Family Pack Biryani</span><span class="dish-price">&#8377;399</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Egg Biryani</h3>
+          <div class="menu-row"><span class="dish-name">Egg Dum Biryani</span><span class="dish-price">&#8377;129</span></div>
+          <div class="menu-row"><span class="dish-name">Double Egg Dum Biryani</span><span class="dish-price">&#8377;149</span></div>
+          <div class="menu-row"><span class="dish-name">Egg Masala Biryani</span><span class="dish-price">&#8377;159</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Chicken Biryani</h3>
+          <div class="menu-row"><span class="dish-name">Hyderabadi Chicken Dum Biryani (1 Pc)</span><span class="dish-price">&#8377;149</span></div>
+          <div class="menu-row"><span class="dish-name">Hyderabadi Chicken Dum Biryani (2 Pc)</span><span class="dish-price">&#8377;279</span></div>
+          <div class="menu-row"><span class="dish-name">Dalchini Dum Biryani (DDM)</span><span class="dish-price">&#8377;169</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Fry Piece Biryani</span><span class="dish-price">&#8377;189</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Boneless Biryani</span><span class="dish-price">&#8377;199</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken 65 Biryani</span><span class="dish-price">&#8377;209</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Majestic Biryani</span><span class="dish-price">&#8377;219</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Tikka Biryani</span><span class="dish-price">&#8377;229</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Mughlai Biryani</span><span class="dish-price">&#8377;229</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Schezwan Biryani</span><span class="dish-price">&#8377;219</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Keema Biryani</span><span class="dish-price">&#8377;229</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Joint Biryani</span><span class="dish-price">&#8377;249</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Wings Biryani</span><span class="dish-price">&#8377;219</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Lollipop Biryani</span><span class="dish-price">&#8377;229</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Roast Biryani</span><span class="dish-price">&#8377;229</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Pepper Biryani</span><span class="dish-price">&#8377;229</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Garlic Biryani</span><span class="dish-price">&#8377;219</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Ginger Biryani</span><span class="dish-price">&#8377;219</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Afghani Biryani</span><span class="dish-price">&#8377;239</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Hariyali Biryani</span><span class="dish-price">&#8377;239</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Special Chicken Biryani</h3>
+          <div class="menu-row"><span class="dish-name">Chicken Supreme Biryani</span><span class="dish-price">&#8377;249</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Special Dum Biryani</span><span class="dish-price">&#8377;249</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Family Pack (4 Members)</span><span class="dish-price">&#8377;549</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Family Pack (5 Members)</span><span class="dish-price">&#8377;699</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Mixed Chicken Biryani</h3>
+          <div class="menu-row"><span class="dish-name">Chicken 65 + Fry Piece Biryani</span><span class="dish-price">&#8377;229</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Boneless + 65 Biryani</span><span class="dish-price">&#8377;239</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Boneless + Fry Piece</span><span class="dish-price">&#8377;239</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Majestic + 65 Biryani</span><span class="dish-price">&#8377;249</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Tikka + Boneless Biryani</span><span class="dish-price">&#8377;249</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Joint + Boneless Biryani</span><span class="dish-price">&#8377;259</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Kheema Biryani</h3>
+          <div class="menu-row"><span class="dish-name">Chicken Keema Biryani</span><span class="dish-price">&#8377;229</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Keema Biryani</span><span class="dish-price">&#8377;329</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Mutton Biryani</h3>
+          <div class="menu-row"><span class="dish-name">Hyderabadi Mutton Dum Biryani</span><span class="dish-price">&#8377;299</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Fry Biryani</span><span class="dish-price">&#8377;329</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Boneless Biryani</span><span class="dish-price">&#8377;349</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Keema Biryani</span><span class="dish-price">&#8377;329</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Ghee Roast Biryani</span><span class="dish-price">&#8377;359</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Pepper Biryani</span><span class="dish-price">&#8377;359</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Majestic Biryani</span><span class="dish-price">&#8377;359</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Chukka Biryani</span><span class="dish-price">&#8377;359</span></div>
+          <div class="menu-row"><span class="dish-name">Special Mutton Biryani</span><span class="dish-price">&#8377;379</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Fish Biryani</h3>
+          <div class="menu-row"><span class="dish-name">Fish Dum Biryani</span><span class="dish-price">&#8377;269</span></div>
+          <div class="menu-row"><span class="dish-name">Fish Fry Biryani</span><span class="dish-price">&#8377;289</span></div>
+          <div class="menu-row"><span class="dish-name">Fish 65 Biryani</span><span class="dish-price">&#8377;299</span></div>
+          <div class="menu-row"><span class="dish-name">Apollo Fish Biryani</span><span class="dish-price">&#8377;309</span></div>
+          <div class="menu-row"><span class="dish-name">Fish Manchurian Biryani</span><span class="dish-price">&#8377;309</span></div>
+          <div class="menu-row"><span class="dish-name">Chilli Fish Biryani</span><span class="dish-price">&#8377;309</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Prawns Biryani</h3>
+          <div class="menu-row"><span class="dish-name">Prawns Dum Biryani</span><span class="dish-price">&#8377;329</span></div>
+          <div class="menu-row"><span class="dish-name">Prawns Fry Biryani</span><span class="dish-price">&#8377;349</span></div>
+          <div class="menu-row"><span class="dish-name">Prawns 65 Biryani</span><span class="dish-price">&#8377;349</span></div>
+          <div class="menu-row"><span class="dish-name">Prawns Manchurian Biryani</span><span class="dish-price">&#8377;359</span></div>
+          <div class="menu-row"><span class="dish-name">Chilli Prawns Biryani</span><span class="dish-price">&#8377;359</span></div>
+          <div class="menu-row"><span class="dish-name">Garlic Prawns Biryani</span><span class="dish-price">&#8377;359</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Special Biryanis</h3>
+          <div class="menu-row"><span class="dish-name">Dalchini Special Biryani</span><span class="dish-price">&#8377;269</span></div>
+          <div class="menu-row"><span class="dish-name">Chef Special Biryani</span><span class="dish-price">&#8377;299</span></div>
+          <div class="menu-row"><span class="dish-name">Supreme Special Biryani</span><span class="dish-price">&#8377;329</span></div>
+          <div class="menu-row"><span class="dish-name">Mixed Non-Veg Biryani</span><span class="dish-price">&#8377;349</span></div>
+          <div class="menu-row"><span class="dish-name">Royal Special Biryani</span><span class="dish-price">&#8377;379</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Family Packs</h3>
+          <div class="menu-row"><span class="dish-name">Chicken Family Pack</span><span class="dish-price">&#8377;549</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Special Family Pack</span><span class="dish-price">&#8377;699</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Family Pack</span><span class="dish-price">&#8377;999</span></div>
+          <div class="menu-row"><span class="dish-name">Mixed Family Pack</span><span class="dish-price">&#8377;1199</span></div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════
+         TAB 5 — PULAO
+    ══════════════════════════════════════ -->
+    <div class="menu-tab-panel" id="tab-pulao">
+      <div class="menu-grid">
+
+        <div class="menu-category">
+          <h3>Chicken Pulao</h3>
+          <div class="menu-row"><span class="dish-name">Chicken Pulao</span><span class="dish-price">&#8377;179</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Fry Piece Pulao</span><span class="dish-price">&#8377;199</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Boneless Pulao</span><span class="dish-price">&#8377;209</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Keema Pulao</span><span class="dish-price">&#8377;229</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken 65 Pulao</span><span class="dish-price">&#8377;219</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Majestic Pulao</span><span class="dish-price">&#8377;229</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Tikka Pulao</span><span class="dish-price">&#8377;239</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Joint Pulao</span><span class="dish-price">&#8377;249</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Mutton Pulao</h3>
+          <div class="menu-row"><span class="dish-name">Mutton Pulao</span><span class="dish-price">&#8377;299</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Fry Pulao</span><span class="dish-price">&#8377;329</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Boneless Pulao</span><span class="dish-price">&#8377;349</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Keema Pulao</span><span class="dish-price">&#8377;329</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Ghee Roast Pulao</span><span class="dish-price">&#8377;359</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Fish Pulao</h3>
+          <div class="menu-row"><span class="dish-name">Fish Pulao</span><span class="dish-price">&#8377;269</span></div>
+          <div class="menu-row"><span class="dish-name">Fish Fry Pulao</span><span class="dish-price">&#8377;289</span></div>
+          <div class="menu-row"><span class="dish-name">Apollo Fish Pulao</span><span class="dish-price">&#8377;299</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Prawns Pulao</h3>
+          <div class="menu-row"><span class="dish-name">Prawns Pulao</span><span class="dish-price">&#8377;329</span></div>
+          <div class="menu-row"><span class="dish-name">Prawns Fry Pulao</span><span class="dish-price">&#8377;349</span></div>
+          <div class="menu-row"><span class="dish-name">Prawns 65 Pulao</span><span class="dish-price">&#8377;349</span></div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════
+         TAB 6 — CURRIES
+    ══════════════════════════════════════ -->
+    <div class="menu-tab-panel" id="tab-curries">
+      <div class="menu-grid">
+
+        <div class="menu-category">
+          <h3>North Indian Veg Curries</h3>
+          <div class="menu-row"><span class="dish-name">Dal Fry</span><span class="dish-price">&#8377;149</span></div>
+          <div class="menu-row"><span class="dish-name">Dal Tadka</span><span class="dish-price">&#8377;169</span></div>
+          <div class="menu-row"><span class="dish-name">Dal Makhani</span><span class="dish-price">&#8377;199</span></div>
+          <div class="menu-row"><span class="dish-name">Mixed Vegetable Curry</span><span class="dish-price">&#8377;199</span></div>
+          <div class="menu-row"><span class="dish-name">Veg Kolhapuri</span><span class="dish-price">&#8377;219</span></div>
+          <div class="menu-row"><span class="dish-name">Veg Hyderabadi</span><span class="dish-price">&#8377;219</span></div>
+          <div class="menu-row"><span class="dish-name">Veg Handi</span><span class="dish-price">&#8377;219</span></div>
+          <div class="menu-row"><span class="dish-name">Kadai Paneer</span><span class="dish-price">&#8377;249</span></div>
+          <div class="menu-row"><span class="dish-name">Paneer Butter Masala</span><span class="dish-price">&#8377;249</span></div>
+          <div class="menu-row"><span class="dish-name">Paneer Tikka Masala</span><span class="dish-price">&#8377;259</span></div>
+          <div class="menu-row"><span class="dish-name">Paneer Lababdar</span><span class="dish-price">&#8377;259</span></div>
+          <div class="menu-row"><span class="dish-name">Paneer Kolhapuri</span><span class="dish-price">&#8377;249</span></div>
+          <div class="menu-row"><span class="dish-name">Paneer Hyderabadi</span><span class="dish-price">&#8377;249</span></div>
+          <div class="menu-row"><span class="dish-name">Paneer Mughlai</span><span class="dish-price">&#8377;259</span></div>
+          <div class="menu-row"><span class="dish-name">Paneer Do Pyaza</span><span class="dish-price">&#8377;249</span></div>
+          <div class="menu-row"><span class="dish-name">Shahi Paneer</span><span class="dish-price">&#8377;259</span></div>
+          <div class="menu-row"><span class="dish-name">Palak Paneer</span><span class="dish-price">&#8377;249</span></div>
+          <div class="menu-row"><span class="dish-name">Methi Paneer</span><span class="dish-price">&#8377;249</span></div>
+          <div class="menu-row"><span class="dish-name">Mushroom Masala</span><span class="dish-price">&#8377;239</span></div>
+          <div class="menu-row"><span class="dish-name">Mushroom Do Pyaza</span><span class="dish-price">&#8377;239</span></div>
+          <div class="menu-row"><span class="dish-name">Mushroom Kadai</span><span class="dish-price">&#8377;249</span></div>
+          <div class="menu-row"><span class="dish-name">Mushroom Hyderabadi</span><span class="dish-price">&#8377;249</span></div>
+          <div class="menu-row"><span class="dish-name">Mushroom Butter Masala</span><span class="dish-price">&#8377;249</span></div>
+          <div class="menu-row"><span class="dish-name">Mushroom Palak</span><span class="dish-price">&#8377;249</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Chicken Curries</h3>
+          <div class="menu-row"><span class="dish-name">Chicken Curry</span><span class="dish-price">&#8377;239</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Masala</span><span class="dish-price">&#8377;249</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Kadai</span><span class="dish-price">&#8377;259</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Hyderabadi</span><span class="dish-price">&#8377;259</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Mughlai</span><span class="dish-price">&#8377;269</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Butter Masala</span><span class="dish-price">&#8377;269</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Kolhapuri</span><span class="dish-price">&#8377;269</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Do Pyaza</span><span class="dish-price">&#8377;259</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Handi</span><span class="dish-price">&#8377;269</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Tikka Masala</span><span class="dish-price">&#8377;279</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Keema Masala</span><span class="dish-price">&#8377;289</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Pepper Masala</span><span class="dish-price">&#8377;279</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Garlic Masala</span><span class="dish-price">&#8377;279</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Ginger Masala</span><span class="dish-price">&#8377;279</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Roast Masala</span><span class="dish-price">&#8377;289</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Mutton Curries</h3>
+          <div class="menu-row"><span class="dish-name">Mutton Curry</span><span class="dish-price">&#8377;329</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Masala</span><span class="dish-price">&#8377;339</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Kadai</span><span class="dish-price">&#8377;349</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Hyderabadi</span><span class="dish-price">&#8377;349</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Mughlai</span><span class="dish-price">&#8377;359</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Kolhapuri</span><span class="dish-price">&#8377;359</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Pepper Masala</span><span class="dish-price">&#8377;359</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Ghee Roast Masala</span><span class="dish-price">&#8377;369</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Keema Masala</span><span class="dish-price">&#8377;349</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Fish Curries</h3>
+          <div class="menu-row"><span class="dish-name">Fish Curry</span><span class="dish-price">&#8377;289</span></div>
+          <div class="menu-row"><span class="dish-name">Fish Masala</span><span class="dish-price">&#8377;299</span></div>
+          <div class="menu-row"><span class="dish-name">Fish Kadai</span><span class="dish-price">&#8377;309</span></div>
+          <div class="menu-row"><span class="dish-name">Fish Hyderabadi</span><span class="dish-price">&#8377;309</span></div>
+          <div class="menu-row"><span class="dish-name">Fish Pepper Masala</span><span class="dish-price">&#8377;309</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Prawns Curries</h3>
+          <div class="menu-row"><span class="dish-name">Prawns Curry</span><span class="dish-price">&#8377;349</span></div>
+          <div class="menu-row"><span class="dish-name">Prawns Masala</span><span class="dish-price">&#8377;359</span></div>
+          <div class="menu-row"><span class="dish-name">Prawns Kadai</span><span class="dish-price">&#8377;369</span></div>
+          <div class="menu-row"><span class="dish-name">Prawns Pepper Masala</span><span class="dish-price">&#8377;369</span></div>
+          <div class="menu-row"><span class="dish-name">Prawns Hyderabadi</span><span class="dish-price">&#8377;369</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Egg Curries</h3>
+          <div class="menu-row"><span class="dish-name">Egg Curry</span><span class="dish-price">&#8377;139</span></div>
+          <div class="menu-row"><span class="dish-name">Double Egg Curry</span><span class="dish-price">&#8377;159</span></div>
+          <div class="menu-row"><span class="dish-name">Egg Masala</span><span class="dish-price">&#8377;169</span></div>
+          <div class="menu-row"><span class="dish-name">Egg Butter Masala</span><span class="dish-price">&#8377;179</span></div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════
+         TAB 7 — MEALS & COMBOS
+    ══════════════════════════════════════ -->
+    <div class="menu-tab-panel" id="tab-meals">
+      <div class="menu-grid">
+
+        <div class="menu-category">
+          <h3>Meals</h3>
+          <div class="menu-row"><span class="dish-name">Veg Meals</span><span class="dish-price">&#8377;99</span></div>
+          <div class="menu-row"><span class="dish-name">Special Veg Meals</span><span class="dish-price">&#8377;129</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Meals</span><span class="dish-price">&#8377;179</span></div>
+          <div class="menu-row"><span class="dish-name">Special Chicken Meals</span><span class="dish-price">&#8377;199</span></div>
+          <div class="menu-row"><span class="dish-name">Mutton Meals</span><span class="dish-price">&#8377;249</span></div>
+          <div class="menu-row"><span class="dish-name">Fish Meals</span><span class="dish-price">&#8377;229</span></div>
+          <div class="menu-row"><span class="dish-name">Prawns Meals</span><span class="dish-price">&#8377;269</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Combos</h3>
+          <div class="menu-row"><span class="dish-name">Chicken Biryani + Soft Drink</span><span class="dish-price">&#8377;199</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Biryani + Chicken 65</span><span class="dish-price">&#8377;299</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Biryani + Omelette</span><span class="dish-price">&#8377;229</span></div>
+          <div class="menu-row"><span class="dish-name">Chicken Biryani + Double Ka Meetha</span><span class="dish-price">&#8377;249</span></div>
+          <div class="menu-row"><span class="dish-name">Family Combo (Biryani + Starter + Drink)</span><span class="dish-price">&#8377;699*</span></div>
+        </div>
+
+      </div>
+      <p class="menu-note">* Price to be confirmed with restaurant.</p>
+    </div>
+
+    <!-- ══════════════════════════════════════
+         TAB 8 — EXTRAS & MORE
+    ══════════════════════════════════════ -->
+    <div class="menu-tab-panel" id="tab-extras">
+      <div class="menu-grid">
+
+        <div class="menu-category">
+          <h3>Raita</h3>
+          <div class="menu-row"><span class="dish-name">Plain Raita</span><span class="dish-price">&#8377;49</span></div>
+          <div class="menu-row"><span class="dish-name">Onion Raita</span><span class="dish-price">&#8377;59</span></div>
+          <div class="menu-row"><span class="dish-name">Boondi Raita</span><span class="dish-price">&#8377;69</span></div>
+          <div class="menu-row"><span class="dish-name">Cucumber Raita</span><span class="dish-price">&#8377;69</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Salads</h3>
+          <div class="menu-row"><span class="dish-name">Onion Salad</span><span class="dish-price">&#8377;39</span></div>
+          <div class="menu-row"><span class="dish-name">Green Salad</span><span class="dish-price">&#8377;59</span></div>
+          <div class="menu-row"><span class="dish-name">Veg Salad</span><span class="dish-price">&#8377;79</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Papad &amp; Curd</h3>
+          <div class="menu-row"><span class="dish-name">Roasted Papad</span><span class="dish-price">&#8377;20</span></div>
+          <div class="menu-row"><span class="dish-name">Fried Papad</span><span class="dish-price">&#8377;25</span></div>
+          <div class="menu-row"><span class="dish-name">Masala Papad</span><span class="dish-price">&#8377;50</span></div>
+          <div class="menu-row"><span class="dish-name">Plain Curd</span><span class="dish-price">&#8377;40</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Add-Ons</h3>
+          <div class="menu-row"><span class="dish-name">Extra Masala</span><span class="dish-price">&#8377;20</span></div>
+          <div class="menu-row"><span class="dish-name">Extra Gravy</span><span class="dish-price">&#8377;30</span></div>
+          <div class="menu-row"><span class="dish-name">Extra Chicken Piece</span><span class="dish-price">&#8377;70</span></div>
+          <div class="menu-row"><span class="dish-name">Extra Mutton Piece</span><span class="dish-price">&#8377;120</span></div>
+          <div class="menu-row"><span class="dish-name">Extra Fish Piece</span><span class="dish-price">&#8377;120</span></div>
+          <div class="menu-row"><span class="dish-name">Extra Prawns</span><span class="dish-price">&#8377;150</span></div>
+          <div class="menu-row"><span class="dish-name">Extra Egg</span><span class="dish-price">&#8377;20</span></div>
+          <div class="menu-row"><span class="dish-name">Extra Curd</span><span class="dish-price">&#8377;30</span></div>
+          <div class="menu-row"><span class="dish-name">Extra Rice</span><span class="dish-price">&#8377;40</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Desserts</h3>
+          <div class="menu-row"><span class="dish-name">Double Ka Meetha</span><span class="dish-price">&#8377;79</span></div>
+          <div class="menu-row"><span class="dish-name">Gulab Jamun (2 Pcs)</span><span class="dish-price">&#8377;60</span></div>
+          <div class="menu-row"><span class="dish-name">Apricot Delight</span><span class="dish-price">&#8377;99*</span></div>
+          <div class="menu-row"><span class="dish-name">Ice Cream — Vanilla</span><span class="dish-price">&#8377;60</span></div>
+          <div class="menu-row"><span class="dish-name">Ice Cream — Chocolate</span><span class="dish-price">&#8377;70</span></div>
+          <div class="menu-row"><span class="dish-name">Ice Cream — Butterscotch</span><span class="dish-price">&#8377;70</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Beverages</h3>
+          <div class="menu-row"><span class="dish-name">Mineral Water (500ml)</span><span class="dish-price">&#8377;20</span></div>
+          <div class="menu-row"><span class="dish-name">Mineral Water (1L)</span><span class="dish-price">&#8377;30</span></div>
+          <div class="menu-row"><span class="dish-name">Soft Drink (250ml)</span><span class="dish-price">&#8377;20</span></div>
+          <div class="menu-row"><span class="dish-name">Soft Drink (500ml)</span><span class="dish-price">&#8377;40</span></div>
+          <div class="menu-row"><span class="dish-name">Soft Drink (750ml)</span><span class="dish-price">&#8377;50</span></div>
+          <div class="menu-row"><span class="dish-name">Soft Drink (1.25L)</span><span class="dish-price">&#8377;70</span></div>
+          <div class="menu-row"><span class="dish-name">Soft Drink (2L)</span><span class="dish-price">&#8377;99</span></div>
+          <div class="menu-row"><span class="dish-name">Thums Up / Sprite / Coca-Cola / Fanta / Limca</span><span class="dish-price">&#8377;20</span></div>
+          <div class="menu-row"><span class="dish-name">Maaza</span><span class="dish-price">&#8377;25</span></div>
+        </div>
+
+        <div class="menu-category">
+          <h3>Hot Beverages</h3>
+          <div class="menu-row"><span class="dish-name">Tea</span><span class="dish-price">&#8377;20</span></div>
+          <div class="menu-row"><span class="dish-name">Special Tea</span><span class="dish-price">&#8377;30</span></div>
+          <div class="menu-row"><span class="dish-name">Coffee</span><span class="dish-price">&#8377;25</span></div>
+          <div class="menu-row"><span class="dish-name">Special Coffee</span><span class="dish-price">&#8377;35</span></div>
+        </div>
+
+      </div>
+      <p class="menu-note">* Price to be confirmed with restaurant.</p>
+    </div>
+
+  </section>
+
+  <section class="order-editorial-section" id="orderSection">
+    <div class="order-editorial-inner">
+      <!-- LEFT: Editorial copy + cards -->
+      <div class="order-editorial-left">
+        <h2 class="order-editorial-heading">ORDER FROM HOME</h2>
+        <p class="order-editorial-headline">Your favourite biryani is only a tap away.</p>
+        <p class="order-editorial-body">Freshly prepared with authentic spices, packed with care and delivered hot across Hyderabad.</p>
+
+        <div class="order-editorial-divider">
+          <span class="divider-line"></span>
+          <span class="divider-diamond">&#10022;</span>
+          <span class="divider-line"></span>
+        </div>
+
+        <div class="order-delivery-cards">
+          <!-- Zomato Card -->
+          <a href="https://www.zomato.com/hyderabad/hotel-dalchini-dilsukhnagar" target="_blank" rel="noopener noreferrer" class="delivery-card delivery-card-zomato">
+            <div class="delivery-card-inner">
+              <img src="images/zomato.png" alt="Zomato" class="delivery-card-logo">
+              <span class="delivery-card-label">Order on Zomato</span>
+              <span class="delivery-card-arrow" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                  <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </div>
+          </a>
+          <!-- Swiggy Card -->
+          <a href="https://www.swiggy.com/city/hyderabad/hotel-dalchini-kothapet-and-dilsukhnagar-rest1272123" target="_blank" rel="noopener noreferrer" class="delivery-card delivery-card-swiggy">
+            <div class="delivery-card-inner">
+              <img src="images/swiggy.png" alt="Swiggy" class="delivery-card-logo">
+              <span class="delivery-card-label">Order on Swiggy</span>
+              <span class="delivery-card-arrow" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                  <path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- RIGHT: Food hero image -->
+      <div class="order-editorial-right">
+        <div class="order-editorial-image-wrap">
+          <img src="images/biryani.webp" alt="Hotel Dalchini signature biryani" class="order-editorial-image">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-logo">
+      <img src="images/hoteldalchini.svg" alt="Hotel Dalchini" width="100" height="100">
+    </div>
+    <div class="footer-box">
+      <div class="footer-box1">
+        
+        <b>HOTEL DALCHINI</b>
+        <p>RESTAURANT | DINE-IN | TAKE AWAY</p>
+        <div class="footer-box2">
+        A: Dilsukhnagar, Hyderabad<br>
+        Telangana, India<br><br>
+        Mon–Sun: 12:00 PM – 10:30 PM
+      </div>
+      </div>
+      
+      <div class="footer-box3">
+        <p class="link-head"><u>PAGES</u></p>
+        <a href="index.html">HOME</a>
+        <a href="menu.html">MENU</a>
+        <a href="about.html">ABOUT</a>
+        <a href="contact.html">CONTACT</a>
+        <a href="privacy.html">PRIVACY</a>
+      </div>
+
+      <div class="footer-box3">
+        <p class="link-head"><u>SOCIAL</u></p>
+        <a href="https://www.zomato.com/hyderabad/hotel-dalchini-dilsukhnagar" target="_blank" rel="noopener noreferrer">ZOMATO</a>
+        <a href="https://www.swiggy.com/city/hyderabad/hotel-dalchini-kothapet-and-dilsukhnagar-rest1272123" target="_blank" rel="noopener noreferrer">SWIGGY</a>
+        <a href="https://www.instagram.com/hotel_dalchini_dilsukhnagar/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
+        <a href="https://maps.app.goo.gl/BTUAG56hA1qtLFz76" target="_blank" rel="noopener noreferrer">GOOGLE MAPS</a>
+      </div>
+    </div>
+    <p>&copy; 2026 by Hotel Dalchini. All rights reserved. <a href="privacy.html">Privacy Policy</a></p>
+  </footer>
+
+  <div id="cookie-banner" class="cookie-banner">
+    <p>We use cookies to improve your experience. By continuing, you accept our <a href="privacy.html">Privacy Policy</a>.</p>
+    <button id="cookie-accept" class="cookie-accept">ACCEPT</button>
+  </div>
+
+  <div class="contact-dock">
+    <a href="https://wa.me/918179947465" class="dock-link" target="_blank" rel="noopener noreferrer" title="Chat on WhatsApp">
+      <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M16 31C23.732 31 30 24.732 30 17C30 9.26801 23.732 3 16 3C8.26801 3 2 9.26801 2 17C2 19.5109 2.661 21.8674 3.81847 23.905L2 31L9.31486 29.3038C11.3014 30.3854 13.5789 31 16 31ZM16 28.8462C22.5425 28.8462 27.8462 23.5425 27.8462 17C27.8462 10.4576 22.5425 5.15385 16 5.15385C9.45755 5.15385 4.15385 10.4576 4.15385 17C4.15385 19.5261 4.9445 21.8675 6.29184 23.7902L5.23077 27.7692L9.27993 26.7569C11.1894 28.0746 13.5046 28.8462 16 28.8462Z" fill="#BFC8D0"/>
+<path d="M28 16C28 22.6274 22.6274 28 16 28C13.4722 28 11.1269 27.2184 9.19266 25.8837L5.09091 26.9091L6.16576 22.8784C4.80092 20.9307 4 18.5589 4 16C4 9.37258 9.37258 4 16 4C22.6274 4 28 9.37258 28 16Z" fill="url(#wa-grad)"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M16 30C23.732 30 30 23.732 30 16C30 8.26801 23.732 2 16 2C8.26801 2 2 8.26801 2 16C2 18.5109 2.661 20.8674 3.81847 22.905L2 30L9.31486 28.3038C11.3014 29.3854 13.5789 30 16 30ZM16 27.8462C22.5425 27.8462 27.8462 22.5425 27.8462 16C27.8462 9.45755 22.5425 4.15385 16 4.15385C9.45755 4.15385 4.15385 9.45755 4.15385 16C4.15385 18.5261 4.9445 20.8675 6.29184 22.7902L5.23077 26.7692L9.27993 25.7569C11.1894 27.0746 13.5046 27.8462 16 27.8462Z" fill="white"/>
+<path d="M12.5 9.49989C12.1672 8.83131 11.6565 8.8905 11.1407 8.8905C10.2188 8.8905 8.78125 9.99478 8.78125 12.05C8.78125 13.7343 9.52345 15.578 12.0244 18.3361C14.438 20.9979 17.6094 22.3748 20.2422 22.3279C22.875 22.2811 23.4167 20.0154 23.4167 19.2503C23.4167 18.9112 23.2062 18.742 23.0613 18.696C22.1641 18.2654 20.5093 17.4631 20.1328 17.3124C19.7563 17.1617 19.5597 17.3656 19.4375 17.4765C19.0961 17.8018 18.4193 18.7608 18.1875 18.9765C17.9558 19.1922 17.6103 19.083 17.4665 19.0015C16.9374 18.7892 15.5029 18.1511 14.3595 17.0426C12.9453 15.6718 12.8623 15.2001 12.5959 14.7803C12.3828 14.4444 12.5392 14.2384 12.6172 14.1483C12.9219 13.7968 13.3426 13.254 13.5313 12.9843C13.7199 12.7145 13.5702 12.305 13.4803 12.05C13.0938 10.953 12.7663 10.0347 12.5 9.49989Z" fill="white"/>
+<defs>
+<linearGradient id="wa-grad" x1="26.5" y1="7" x2="4" y2="28" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5BD066"/>
+<stop offset="1" stop-color="#27B43E"/>
+</linearGradient>
+</defs>
+</svg>
+    </a>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>
